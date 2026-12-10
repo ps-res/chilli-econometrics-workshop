@@ -6,7 +6,7 @@ Department of Economics, Vijayanagara Sri Krishnadevaraya University, Ballari, K
 
 This repository contains the SAS demonstration programs for a three-hour invited lecture for faculty and postgraduate researchers. The case study integrates dry chilli market observations and district-level climate indicators for Karnataka.
 
-> **Data availability:** The public repository currently includes **code only**. Market, climate and GIS datasets are not included while source-data redistribution permissions are reviewed. The scripts will not execute end-to-end until suitable datasets are supplied. Do not interpret an absence of program errors in the author's separate environment as evidence that this public repository is independently reproducible.
+> **Data availability:** The public repository includes the SAS programs and **prepared district climate data** (`rawdata/climvars.sas7bdat`). The original market observations, merged market–climate dataset and GIS files are not included while their redistribution permissions are reviewed. The scripts will not execute end-to-end until suitable authorised market and GIS datasets are supplied. Do not interpret an absence of program errors in the author's separate environment as evidence that this public repository is independently reproducible.
 
 ## Programme
 
@@ -25,6 +25,8 @@ chilli-econometrics-workshop/
 │   ├── 01_Data_preparation.sas
 │   ├── 02_Data_visualization.sas
 │   └── 03_Regression_analysis.sas
+├── rawdata/
+│   └── climvars.sas7bdat
 ├── .gitignore
 └── README.md
 ```
@@ -33,7 +35,7 @@ chilli-econometrics-workshop/
 
 1. Sign in to [SAS OnDemand for Academics](https://www.sas.com/en_us/software/on-demand-for-academics.html), or use a compatible SAS installation.
 2. Download this repository as a ZIP or clone it to the SAS home directory. Keep the folder name **`chilli-econometrics-workshop`**.
-3. If you have authorised copies of the required datasets, create the `rawdata/` folder and place `DRYCHILLIES1.csv` and `climvars.sas7bdat` inside it. The data preparation program creates `dc_clim.sas7bdat` there.
+3. The `rawdata/` folder already contains `climvars.sas7bdat`. Obtain an authorised copy of `DRYCHILLIES1.csv` and place it beside the climate dataset. The data preparation program creates `dc_clim.sas7bdat` there.
 4. For choropleth demonstrations, create `GIS/` and place a compatible GADM v3.6 district shapefile, including its associated `.dbf`, `.shx` and `.prj` files, inside that folder. Follow the data provider's terms; GIS work is optional.
 5. Open the SAS programs from `programs/` and execute the required sections in sequence. Inspect the SAS log and intermediate results after every stage.
 
@@ -71,6 +73,6 @@ Market data may contain multiple daily records per district, while climate varia
 - District boundaries: [GADM](https://gadm.org/).
 - Statistical environment: [SAS OnDemand for Academics](https://www.sas.com/en_us/software/on-demand-for-academics.html).
 
-Original third-party data and spatial boundaries remain subject to their providers' conditions. **No blanket redistribution rights or licence for third-party data are asserted.** The public scripts are supplied as educational examples; a code licence has not yet been selected.
+The prepared climate data are derived from TerraClimate; the [Earth Engine TerraClimate entry](https://developers.google.com/earth-engine/datasets/catalog/IDAHO_EPSCOR_TERRACLIMATE) describes that underlying collection as CC0. Original market data and spatial boundaries remain subject to their providers' conditions. **No blanket redistribution rights or licence for third-party data are asserted.** The public scripts are supplied as educational examples; a code licence has not yet been selected.
 
 **Maintainer:** ps-res
