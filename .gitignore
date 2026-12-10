@@ -1,0 +1,22 @@
+# Editor and OS files
+*~
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs and temporary outputs
+*.log
+*.lst
+
+# Credentials and private configuration
+github-token.txt
+.env
+*.pem
+*.key
+
+# Third-party or generated datasets (not approved for public redistribution)
+rawdata/
+GIS/
+*.sas7bdat
+*.csv
